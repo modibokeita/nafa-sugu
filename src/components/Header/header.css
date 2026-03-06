@@ -1,0 +1,165 @@
+/* Header */
+header{
+    background-color: #0c0f1a;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Navbar */
+.navbar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #292b31;
+}
+
+/* Logo */
+.nav-logo{
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px 10px;
+    color: white;
+}
+
+/* Links container */
+.navbar-links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Links */
+a{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+/* Header nav icons */
+.header-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1em;
+}
+
+/* Icons */
+.menu-icon,
+.cart-icon{
+    color: white;
+}
+
+.cart-icon{
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-count{
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* Category dropdown */
+.category{
+    position: relative;
+    cursor: pointer;
+}
+
+.category span{
+    color: white;
+    font-size: 16px;
+}
+
+.category-links{
+    position: absolute;
+    top: 30px;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    background: #1e2231;
+    padding: 10px 20px;
+    gap: 10px;
+}
+
+.category:hover .category-links{
+    display: flex;
+}
+
+/* ========================= */
+/* Tablet (768px and up) */
+/* ========================= */
+
+@media (min-width: 768px){
+
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-links{
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .header-nav{
+        width: auto;
+        gap: 20px;
+    }
+
+    .menu-icon{
+        display: none;
+    }
+
+}
+
+/* ========================= */
+/* Desktop (1024px and up) */
+/* ========================= */
+
+@media (min-width: 1024px){
+
+    .navbar{
+        padding: 15px 60px;
+    }
+
+    .nav-logo{
+        font-size: 28px;
+    }
+
+    a{
+        font-size: 18px;
+    }
+
+    .navbar-links{
+        gap: 40px;
+    }
+
+    .category-links{
+        position: absolute;
+        min-width: 180px;
+        top: 20px;
+        padding: 10px 20px;
+        margin-left: -50px ;
+    }
+   header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   }
+   .navbar{
+    background: none;
+   }
+
+}
